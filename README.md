@@ -30,8 +30,7 @@ Proyecto para actualizar AEK.
 | `programacion/` | Código fuente Java |
 | `bbdd/sql/` | Scripts SQL, numerados por orden de ejecución |
 | `web/` | Páginas HTML y hojas de estilo |
-| `docs/` | Documentación técnica |
-| `evidencias/` | Historiales Git, revisiones y auditoría |
+| `docs/` | Documentación técnica || `evidencias/` | Historiales Git, revisiones y auditoría |
 
 ## Cómo empezar
 
