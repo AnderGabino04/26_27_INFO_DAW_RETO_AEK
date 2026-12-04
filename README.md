@@ -1,16 +1,15 @@
-# RETO · <InfoServices S.L. - Escuela de Idiomas AEK >
+# RETO · InfoServices S.L. - Escuela de Idiomas AEK
 
 <!-- LAB 01: sustituid todo lo que está entre < > y borrad estos comentarios. -->
 
-<Qué problema resuelve el proyecto, para quién y qué partes tiene, en 3-4 frases.>
+Proyecto para actualizar AEK.
 
 ## Equipo
 
 | Integrante | Usuario Git | Responsabilidad principal |
 | --- | --- | --- |
-| <Ander Gabino> | <@AnderGabino04> | <BBDD / Coordinación> |
-| <Aimar Gil> | <@usuarioDeGit> | <Programación / Web> |
-| <Nombre Apellido> | <@usuarioDeGit> | <...> |
+| Ander Gabino | @AnderGabino04 | <BBDD / Coordinación / DIGI|
+| Aimar Gil | @ikebk-cymk | Programación / Web / SOS|
 
 ## Índice de la documentación
 
