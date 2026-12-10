@@ -1,15 +1,13 @@
 # RETO · InfoServices S.L. - Escuela de Idiomas AEK
 
-<!-- LAB 01: sustituid todo lo que está entre < > y borrad estos comentarios. -->
-
-Proyecto para actualizar AEK.
+Aplicación integral desarrollada por InfoServices S.L. para modernizar la gestión académica y la presencia digital de la Escuela de Idiomas AEK. El sistema permite al personal del centro administrar alumnos, cursos y matrículas de forma centralizada, a la vez que ofrece un portal web informativo para los estudiantes. El proyecto está dividido en tres módulos principales: una aplicación de escritorio en Java, una base de datos relacional y una interfaz web en HTML y CSS.
 
 ## Equipo
 
 | Integrante | Usuario Git | Responsabilidad principal |
 | --- | --- | --- |
-| Ander Gabino | @AnderGabino04 | <BBDD / Coordinación / DIGI|
-| Aimar Gil | @ikebk-cymk | Programación / Web / SOS|
+| Ander Gabino | @AnderGabino04 | BBDD / Coordinación / DIGI |
+| Aimar Gil | @ikebk-cmyk | Programación / Web / SOS |
 
 ## Índice de la documentación
 
@@ -23,13 +21,11 @@ Proyecto para actualizar AEK.
 
 ## Estructura del repositorio
 
-<!-- Si vuestro código está en otras carpetas, corregid esta tabla. -->
-
 | Carpeta | Contenido |
 | --- | --- |
-| `programacion/` | Código fuente Java |
+| `programacion/src/` | Código fuente Java |
 | `bbdd/sql/` | Scripts SQL, numerados por orden de ejecución |
-| `web/` | Páginas HTML y hojas de estilo |
+| `web/css/` | Páginas HTML y hojas de estilo |
 | `docs/` | Documentación técnica |
 | `evidencias/` | Historiales Git, revisiones y auditoría |
 
