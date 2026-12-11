@@ -38,7 +38,7 @@ Aplicación integral desarrollada por InfoServices S.L. para modernizar la gesti
 | Herramienta | Versión | Para qué |
 | --- | --- | --- |
 | JDK | <21> | Compilar y ejecutar la aplicación |
-| <MySQL / MariaDB> | <8.0> | Base de datos |
+| <MySQL> | <8.0> | Base de datos |
 | <Conector JDBC> | <...> | Conexión de Java con la base de datos |
 | Navegador web | Actual | Ver la web |
 
