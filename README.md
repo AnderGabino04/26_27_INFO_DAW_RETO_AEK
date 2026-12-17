@@ -7,7 +7,7 @@ Aplicación integral desarrollada por InfoServices S.L. para modernizar la gesti
 | Integrante | Usuario Git | Responsabilidad principal |
 | --- | --- | --- |
 | Ander Gabino | @AnderGabino04 | BBDD / Coordinación / DIGI |
-| Aimar Gil | @ikebk-cmyk | Programación / Web / SOS |
+| Aimar Gil | @ikebk-cymk | Programación / Web / SOS |
 
 ## Índice de la documentación
 
@@ -37,17 +37,17 @@ Aplicación integral desarrollada por InfoServices S.L. para modernizar la gesti
 
 | Herramienta | Versión | Para qué |
 | --- | --- | --- |
-| JDK | <21> | Compilar y ejecutar la aplicación |
-| <MySQL> | <8.0> | Base de datos |
-| <Conector JDBC> | <...> | Conexión de Java con la base de datos |
+| JDK | 21 | Compilar y ejecutar la aplicación |
+| MySQL | 8.0 | Base de datos |
+| Conector JDBC | Pendiente de confirmar | Conexión de Java con la base de datos |
 | Navegador web | Actual | Ver la web |
 
 ### Orden de puesta en marcha
 
 1. Crear la base de datos: ver [guía de reconstrucción](docs/bbdd/README.md).
-2. <Abrir el proyecto Java en Eclipse y configurar la conexión en ...>
-3. <Abrir web/index.html en el navegador.>
+2. Abrir el proyecto Java en Eclipse y configurar la conexión con la base de datos.
+3. Abrir `web/index.html` en el navegador.
 
 ### Dependencias entre partes
 
-<Qué parte necesita a cuál. Ejemplo: la aplicación Java no arranca sin la base de datos creada.>
+La aplicación Java necesita la base de datos creada y configurada para poder gestionar la información académica. La interfaz web permite consultar la información de la escuela mediante el navegador.
