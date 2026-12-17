@@ -6,7 +6,7 @@ Aplicación integral desarrollada por InfoServices S.L. para modernizar la gesti
 
 | Integrante | Usuario Git | Responsabilidad principal |
 | --- | --- | --- |
-| Ander Gabino | @AnderGabino04 | BBDD / Coordinación / DIGI |
+| Ander Gabino | @AnderGabino04 | BBDD  / DIGI 
 | Aimar Gil | @ikebk-cymk | Programación / Web / SOS |
 
 ## Índice de la documentación
